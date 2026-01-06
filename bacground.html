@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color:Cyan;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* ===== Marquee ===== */
+        .marquee {
+            width: 100%;
+            background: darkgray;
+            color:black;
+            overflow: hidden;
+            white-space: nowrap;
+            padding: 15px 0;
+        }
+
+        .marquee span {
+            display: inline-block;
+            padding-left: 100%;
+            font-size: 32px;
+            font-weight: bold;
+            animation: marquee 10s linear infinite;
+        }
+
+        @keyframes marquee {
+            from { transform: translateX(0); }
+            to { transform: translateX(-100%); }
+        }
+
+        /* ===== Layout ===== */
+        .main {
+            display: flex;
+            min-height: calc(100vh - 80px);
+        }
+
+        /* ===== Left Menu ===== */
+        .sidebar {
+            width: 200px;
+            background: #;
+            display: flex;
+            flex-direction: column;
+            padding-top: 50px;
+            align-items: center;
+        }
+
+        .sidebar button {
+            width: 150px;
+            margin: 10px 0;
+            padding: 12px;
+            font-size: 15px;
+            border: none;
+            background: black;
+            color: white;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .sidebar button:hover {
+            background: #0056b3;
+        }
+
+        /* RED ABOUT ME BUTTON */
+        .sidebar .about-btn {
+            background: red;
+        }
+
+        .sidebar .about-btn:hover {
+            background: red;
+        }
+
+        /* ===== Middle Text ===== */
+        .intro {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 40px;
+        }
+
+        .intro h1,
+        .intro h2 {
+            color: blue;
+            margin: 0;
+        }
+
+        .intro h3 {
+            color: red;
+            margin-top: 10px;
+            font-weight: normal;
+        }
+
+        /* ===== Right Content ===== */
+        .content {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding-right: 80px;
+        }
+
+        .content img {
+            width: 250px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid Cyan;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <span>GIDEON'S  PORTFOLIO </span>
+    </div>
+
+    <!-- Main Layout -->
+    <div class="main">
+
+        <!-- Left Buttons -->
+        <div class="sidebar">
+            <a href="Education.html"><button>Home</button></a>
+            <button>SKILLS</button>
+            <a href="Education.html"><button>EDUCATION</button></a>
+            <button>CONTACT</button>
+            <button class="about-btn">ABOUT ME</button>
+        </div>
+
+        <!-- Middle Text -->
+        <div class="intro">
+            <h1>Hi There,</h1>
+            <h2>I am Gideon Ivutha</h2>
+            <h3>I am Network Admin</h3>
+        </div>
+
+        <!-- Right Image -->
+        <div class="content">
+            <img src="gid.jpg" alt="My Image">
+        </div>
+
+    </div>
+
+</body>
+</html>
